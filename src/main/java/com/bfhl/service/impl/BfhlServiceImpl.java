@@ -17,7 +17,7 @@ public class BfhlServiceImpl implements BfhlService {
     private static final String USER_NAME = "shaifali_bachhall";
     private static final String DOB = "25042004"; // Example DOB, change as needed
     private static final String USER_ID = USER_NAME + "_" + DOB;
-    private static final String EMAIL = "shaifalibachhall@acropolis.in";
+    private static final String EMAIL = "shaifalibachhall230620@acropolis.in";
     private static final String ROLL_NUMBER = "0827AL231118";
 
     @Override
